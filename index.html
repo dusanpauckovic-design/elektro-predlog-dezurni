@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Osigurač · električari u Beogradu, hitno 0–24</title>
+<meta name="claude:search" content="Prototip 1 „Dežurni“ sajta za električarski servis u Beogradu (radno ime Osigurač): grafit i signalno žuta, vodič „Šta se desilo?“ na prvom ekranu, cenovnik kao svetleća tabla, provera naselja i gotova poruka za Viber, WhatsApp i SMS.">
+<meta name="description" content="Osigurač: električari u Beogradu. Hitne popravke isti dan, cena pre posla, čisto za sobom. Kliknite šta se desilo i pošaljite nam poruku.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#111214">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Electrician","name":"Osigurač","description":"Električarski servis u Beogradu: hitne popravke, rasveta, utičnice, table, nova instalacija i punjači za automobile.","areaServed":{"@type":"City","name":"Beograd"},"priceRange":"2.000–10.000 din","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"07:00","closes":"21:00"}],"makesOffer":[{"@type":"Offer","name":"Izlazak i pregled","description":"2.000 din"},{"@type":"Offer","name":"Hitan izlazak, isti dan","description":"4.000 din"},{"@type":"Offer","name":"Noću, nedeljom i praznikom","description":"6.000 din"},{"@type":"Offer","name":"Prigradske opštine","description":"+1.000 din"},{"@type":"Offer","name":"Traženje kvara u zidu","description":"od 3.000 din"},{"@type":"Offer","name":"Zamena utičnice","description":"2.000 din"},{"@type":"Offer","name":"Zamena prekidača","description":"2.000 din"},{"@type":"Offer","name":"Zamena osigurača automatskim","description":"2.500 din"}]}</script>
+<style>
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;overflow-x:clip}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+button,input,textarea,select{font:inherit;color:inherit}
+[hidden]{display:none!important}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.ik{width:22px;height:22px;flex:none}
+.band{padding-block:clamp(48px,7vw,112px);padding-inline:max(5vw,16px)}
+.unutra{max-width:1240px;margin-inline:auto}
+:focus-visible{outline:3px solid var(--fokus,currentColor);outline-offset:3px}
+.dugme{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 22px;cursor:pointer;text-decoration:none;font-weight:700;border:0}
+.dg-ekran{animation:dg-ulaz .28s ease-out}
+@keyframes dg-ulaz{from{opacity:0;transform:translateY(8px)}}
+.dg-izbor{display:flex;align-items:center;gap:14px;width:100%;text-align:left;cursor:pointer;min-height:56px}
+.dg-izbor .dg-str{margin-left:auto;opacity:.55;transition:transform .2s}
+.dg-izbor:hover .dg-str{transform:translateX(3px);opacity:1}
+.dg-saveti{padding-left:1.4em}
+.dg-saveti li{margin-bottom:8px}
+.dg-cene ul,.cen ul,.pokr ul{list-style:none;margin:0;padding:0}
+.dg-cene li,.cen-red{display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+.dg-cene small,.cen-naziv small{display:block;font-size:.82em;opacity:.7;font-weight:400}
+.dg-cene b,.cen-iznos{white-space:nowrap;font-variant-numeric:tabular-nums}
+.dg-klizac input[type=range]{width:100%}
+.pf-polja{display:grid;gap:14px}
+.pf-polje{display:grid;gap:6px}
+.pf-polje input,.pf-polje textarea{width:100%;min-height:50px;padding:12px 14px}
+.pf-kada{border:0;margin:0;padding:0}
+.pf-kada div{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.pil{position:relative;display:inline-flex}
+.pil input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.pil span{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;cursor:pointer}
+.pf-pregled pre{white-space:pre-wrap;margin:0;font:inherit}
+.pf-dugmad{display:flex;flex-wrap:wrap;gap:10px}
+.dg-ispocetka{background:none;border:0;padding:10px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.pit details summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.pit details summary::-webkit-details-marker{display:none}
+.pit details summary::after{content:'+';font-weight:400;font-size:1.4em;line-height:1;transition:transform .2s}
+.pit details[open] summary::after{transform:rotate(45deg)}
+.sada{display:inline-flex;align-items:center;gap:8px}
+.sada i{width:9px;height:9px;border-radius:50%;background:currentColor;flex:none}
+.sada[data-stanje=otvoreno] i{background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:puls 2s infinite}
+.sada[data-stanje=hitno] i{background:#f59e0b}
+@keyframes puls{70%{box-shadow:0 0 0 8px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.traka-tel{display:none}
+@media (max-width:760px){
+ .traka-tel{display:grid;grid-template-columns:1fr 1fr 1.5fr;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:8px}
+ .traka-tel a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:54px;text-decoration:none;font-size:13px;font-weight:700}
+ .traka-tel a.glavni{flex-direction:row;gap:8px;font-size:15px}
+ body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+}
+
+:root{--bg:#111214;--bg2:#1b1c1f;--bg3:#232428;--bg4:#0b0c0d;--linija:#2e2f34;--linija2:#3c3e44;--tekst:#f4f4f2;--meko:#a9abb2;--zuto:#ffd400;--crveno:#ff4a3d;--fokus:#ffd400;color-scheme:dark;
+ --naslov:'Big Shoulders Display',Impact,'Arial Narrow',sans-serif;--mono:'JetBrains Mono',ui-monospace,Consolas,monospace;
+ --trake:repeating-linear-gradient(-45deg,var(--zuto) 0 10px,#111214 10px 20px)}
+body{background:var(--bg);color:var(--tekst);font:17px/1.55 'Barlow',system-ui,sans-serif}
+h1,h2,h3{font-family:var(--naslov);text-transform:uppercase;line-height:.95;margin:0;letter-spacing:.005em}
+h2{font-size:clamp(46px,6vw,86px);font-weight:900}
+h3{font-weight:800}
+::selection{background:var(--zuto);color:#111}
+.zuto{color:var(--zuto)}
+.dugme{border-radius:12px;font-size:17px;transition:background .15s,box-shadow .15s,transform .15s}
+.dugme:active{transform:scale(.98)}
+.dugme.z{background:var(--zuto);color:#111214}
+.dugme.z:hover{background:#ffe24d}
+.dugme.obrub{background:transparent;color:var(--tekst);box-shadow:inset 0 0 0 2px var(--linija2)}
+.dugme.obrub:hover{box-shadow:inset 0 0 0 2px var(--zuto)}
+.dugme.veliko{min-height:64px;font-size:20px;padding:14px 28px;border-radius:14px}
+.dugme.veliko .ik{width:26px;height:26px}
+.dugme.mali{min-height:44px;padding:8px 16px;font-size:15px;border-radius:10px}
+.oznaka{display:flex;align-items:center;gap:12px;margin:0 0 16px;font:700 13px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--zuto)}
+.oznaka::before{content:'';width:30px;height:10px;background:var(--trake);flex:none}
+.sekcija-vrh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.75fr);gap:18px 56px;align-items:end;margin-bottom:clamp(30px,4vw,52px)}
+.sekcija-vrh .opis{color:var(--meko);margin:0;max-width:46ch;font-size:18px}
+
+/* zaglavlje */
+.zaglavlje{position:sticky;top:0;z-index:40;background:rgba(17,18,20,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--linija);padding-inline:max(5vw,16px)}
+.zaglavlje::before{content:'';position:absolute;left:0;right:0;top:0;height:4px;background:var(--trake)}
+.zag{max-width:1240px;margin:auto;display:flex;align-items:center;gap:22px;min-height:72px;padding-top:4px}
+.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font:900 31px/1 var(--naslov);text-transform:uppercase;letter-spacing:.03em;min-height:44px}
+.logo .znak{width:30px;height:30px}
+.meni{display:flex;gap:2px;margin-left:auto;font-weight:600;font-size:15px}
+.meni a{text-decoration:none;padding:10px 12px;border-radius:8px;color:var(--meko);min-height:44px;display:flex;align-items:center}
+.meni a:hover{color:var(--tekst);background:var(--bg2)}
+.zag-desno{display:flex;align-items:center;gap:14px}
+.sada{font:500 13px/1.2 var(--mono);color:var(--tekst)}
+.zag .sada{color:var(--meko)}
+.sada[data-stanje=hitno] i{background:var(--zuto)}
+
+/* prvi ekran */
+.prvi{position:relative;overflow:hidden;padding-top:clamp(28px,4.5vw,64px)}
+.prvi::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:radial-gradient(ellipse 70% 80% at 25% 30%,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse 70% 80% at 25% 30%,#000 30%,transparent 75%);pointer-events:none}
+.prvi::after{content:'';position:absolute;width:720px;height:720px;right:-200px;top:-260px;background:radial-gradient(circle,rgba(255,212,0,.11),transparent 62%);pointer-events:none}
+.prvi-mreza{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:clamp(28px,4.5vw,72px);align-items:start}
+.prvi-tekst{padding-top:clamp(0px,2vw,24px);container-type:inline-size}
+.nadnaslov{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:0 0 22px;font:500 13px/1.2 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--meko)}
+.nadnaslov .sada{border:1px solid var(--linija2);border-radius:999px;padding:8px 14px;text-transform:none;letter-spacing:0;font-size:14px;background:rgba(27,28,31,.7)}
+h1{font-size:clamp(56px,21.6cqi,150px);font-weight:900;line-height:.84;letter-spacing:-.005em}
+h1 span{display:block}
+.uvod{font-size:clamp(18px,1.55vw,22px);color:#d9dade;max-width:31ch;margin:24px 0 28px;line-height:1.45}
+.prvi-dugmad{display:flex;flex-wrap:wrap;gap:12px}
+.prvi-dugmad .dugme.z{box-shadow:0 18px 40px -16px rgba(255,212,0,.55)}
+.cinjenice{list-style:none;padding:0;margin:34px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:560px;border-top:1px solid var(--linija2)}
+.cinjenice li{padding:14px 12px 0 0}
+.cinjenice li+li{padding-left:16px;border-left:1px solid var(--linija)}
+.cinjenice b{display:block;font:800 32px/1 var(--naslov);color:var(--zuto);text-transform:uppercase}
+.cinjenice span{display:block;margin-top:4px;font-size:14px;color:var(--meko);line-height:1.3}
+.tabla{width:min(100%,360px);margin-top:42px;overflow:visible}
+.t-telo{fill:#1b1c1f;stroke:#33353a}
+.t-ok{fill:#3a3c42}
+.t-pao{fill:var(--zuto);animation:trep 1.6s steps(2,jump-none) infinite}
+.t-br{font:500 10px var(--mono);fill:#6d7077;text-anchor:middle}
+@keyframes trep{50%{opacity:.25}}
+
+/* kartica sa vodičem */
+.kartica{position:relative;background:var(--bg2);border:1px solid var(--linija2);border-radius:22px;overflow:hidden;box-shadow:0 40px 90px -40px rgba(0,0,0,.9),0 0 0 6px rgba(255,212,0,.035);transition:box-shadow .3s,border-color .3s}
+.kartica::before{content:'';display:block;height:8px;background:var(--trake)}
+.kartica-vrh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:18px 22px 0}
+.kartica-vrh h2{font:700 13px/1.2 var(--mono);letter-spacing:.12em;color:var(--zuto)}
+.kartica-vrh p{margin:0;font:500 12px var(--mono);color:#7d8087;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
+.dg{padding:12px 22px 24px}
+.kartica:has(.dg[data-hitnost=odmah]){border-color:var(--crveno);box-shadow:0 0 0 2px var(--crveno),0 40px 100px -30px rgba(255,74,61,.55)}
+.kartica:has(.dg[data-hitnost=odmah])::before{height:12px;background:repeating-linear-gradient(-45deg,var(--crveno) 0 10px,var(--zuto) 10px 20px);animation:trake .9s linear infinite}
+@keyframes trake{to{background-position:28.28px 0}}
+
+/* vodič */
+.dg-vrh{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px;min-height:44px}
+.dg-napredak{list-style:none;margin:0;padding:0;display:flex;gap:16px;font:500 12px/1 var(--mono);text-transform:uppercase;letter-spacing:.04em;color:#83868d}
+.dg-napredak li{display:flex;align-items:center;gap:7px;white-space:nowrap}
+.dg-napredak li span{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;border:1px solid #484a51;font-weight:700;font-size:12px}
+.dg-napredak li[aria-current]{color:var(--tekst)}
+.dg-napredak li[aria-current] span{background:var(--zuto);border-color:var(--zuto);color:#111}
+.dg-napredak li[data-gotovo]{color:#b8bac0}
+.dg-napredak li[data-gotovo] span{border-color:var(--zuto);color:var(--zuto)}
+.dg-nazad{display:inline-flex;align-items:center;gap:6px;background:none;border:1px solid var(--linija2);border-radius:999px;min-height:44px;padding:6px 14px 6px 10px;cursor:pointer;font-weight:600;font-size:15px}
+.dg-nazad:hover{border-color:var(--zuto)}
+.dg-nazad .ik{width:18px;height:18px}
+.dg-pitanje{font-size:clamp(32px,3vw,42px);font-weight:900;margin:0 0 16px;line-height:.95}
+.dg-pitanje:focus{outline:none}
+.dg-kontekst{margin:0 0 8px;font:700 12px/1.4 var(--mono);color:var(--zuto);text-transform:uppercase;letter-spacing:.05em}
+.dg-kontekst:empty{display:none}
+.dg-izbori{display:grid;gap:8px}
+.dg-izbori-start{grid-template-columns:repeat(2,minmax(0,1fr))}
+.dg-izbor{background:var(--bg3);border:1px solid var(--linija);border-radius:12px;padding:12px 16px;color:var(--tekst);font-weight:600;font-size:16px;line-height:1.25;transition:border-color .15s,background .15s,transform .15s}
+.dg-izbor:hover{border-color:var(--zuto);background:#2a2b30}
+.dg-izbor:active{transform:scale(.985)}
+.dg-izbori-start .dg-izbor{flex-direction:column;align-items:flex-start;justify-content:space-between;gap:12px;min-height:108px;padding:14px 14px 13px}
+.dg-izbori-start .dg-str{display:none}
+.dg-ik{width:28px;height:28px;color:var(--zuto)}
+.dg-izbor-hitno{border-color:rgba(255,74,61,.55);background:linear-gradient(140deg,rgba(255,74,61,.2),rgba(255,74,61,.03) 70%)}
+.dg-izbor-hitno .dg-ik{color:#ff6d61}
+.dg-izbor-hitno:hover{border-color:var(--crveno);background:linear-gradient(140deg,rgba(255,74,61,.28),rgba(255,74,61,.06) 70%)}
+.dg-izbor .dg-str{width:20px;height:20px;color:var(--zuto)}
+.dg-klizac{display:grid;gap:12px}
+.dg-klizac label{font:900 clamp(60px,6vw,80px)/.9 var(--naslov);color:var(--zuto)}
+.dg-klizac input[type=range]{accent-color:var(--zuto);height:44px;margin:0;cursor:pointer}
+.dg-procena{margin:0;color:#dcdde1}
+.dg-dalje{background:var(--zuto);color:#111;border-radius:12px;justify-self:start}
+.dg-dalje:hover{background:#ffe24d}
+.dg-dalje .ik{width:20px;height:20px}
+.dg-hitnost{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:0 0 14px;padding:10px 14px;border-radius:10px;font-size:15px;line-height:1.35}
+.dg-hitnost b{font:700 13px var(--mono);text-transform:uppercase;letter-spacing:.08em}
+.dg-hitnost .ik{width:20px;height:20px}
+.dg-h-odmah{background:var(--crveno);color:#fff}
+.dg-h-danas{background:var(--zuto);color:#111}
+.dg-h-termin{background:var(--bg3);color:var(--tekst);box-shadow:inset 0 0 0 1px var(--linija2)}
+.dg-h-termin .ik{color:var(--zuto)}
+.dg-h-mreza{background:#1d2735;color:#d5e4ff;box-shadow:inset 0 0 0 1px #2f3f57}
+.dg-saveti{list-style:none;padding:0;margin:0 0 14px;counter-reset:s}
+.dg-saveti li{counter-increment:s;position:relative;padding-left:40px;margin-bottom:11px;color:#e6e7ea;min-height:28px}
+.dg-saveti li::before{content:counter(s);position:absolute;left:0;top:-1px;width:28px;height:28px;border-radius:7px;background:var(--bg3);border:1px solid var(--linija2);display:grid;place-items:center;font:700 13px/1 var(--mono);color:var(--zuto)}
+.dg-saveti b{background:var(--crveno);color:#fff;padding:1px 7px;border-radius:5px;font-family:var(--mono)}
+.dg-link{display:inline-flex;align-items:center;gap:8px;color:var(--zuto);font-weight:700;min-height:44px;margin-bottom:10px;text-underline-offset:4px}
+.dg-link .ik{width:18px;height:18px}
+.dg-cene{border-top:1px dashed var(--linija2);padding-top:12px;margin-top:4px}
+.dg-cene-n{margin:0 0 4px;font:700 12px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--meko)}
+.dg-cene li{padding:8px 0;border-bottom:1px solid var(--linija);font-size:15px}
+.dg-cene li:last-child{border-bottom:0}
+.dg-cene b{font:700 15px var(--mono);color:var(--zuto)}
+.dg-cene .dg-procena{margin-top:8px;font-size:15px;padding:10px 12px;border-radius:10px;background:rgba(255,212,0,.08);border:1px solid rgba(255,212,0,.25)}
+.dg-kraj{margin-top:18px;border-top:1px solid var(--linija2);padding-top:20px}
+.pf-naslov{margin:0 0 14px;font:900 30px/1 var(--naslov);text-transform:uppercase}
+.pf-polje>span,.pf-kada legend{font-size:14px;font-weight:600;color:var(--meko)}
+.pf-polje i{font-style:normal;font-weight:400;opacity:.85}
+.pf-polje input,.pf-polje textarea{background:#0f1012;border:1px solid var(--linija2);border-radius:10px;color:var(--tekst);font-size:16px;resize:vertical}
+.pf-polje input::placeholder,.pf-polje textarea::placeholder,.cen-trazi input::placeholder,.pokr-polje input::placeholder{color:#767980}
+.pf-polje input:focus,.pf-polje textarea:focus{border-color:var(--zuto);outline:none;box-shadow:0 0 0 3px rgba(255,212,0,.22)}
+.pil span{border:1px solid var(--linija2);border-radius:999px;font-size:15px;font-weight:600;color:#d9dade;background:#0f1012;transition:background .15s}
+.pil:hover span{border-color:#6a6d74}
+.pil input:checked+span{background:var(--zuto);border-color:var(--zuto);color:#111}
+.pil input:focus-visible+span{outline:3px solid var(--zuto);outline-offset:2px}
+.pf-pokr{margin:12px 0 0;font-size:15px;color:var(--zuto)}
+.pf-pokr:empty{display:none}
+.pf-pregled{margin:16px 0 14px;background:var(--bg4);border:1px solid var(--linija);border-left:3px solid var(--zuto);border-radius:10px;padding:12px 14px}
+.pf-pregled-n{margin:0 0 6px;font:700 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--meko)}
+.pf-pregled pre{font:500 14px/1.6 var(--mono);color:#eceded}
+.pf-dugmad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.pf-dugmad .dugme{border-radius:11px;font-size:16px;min-height:52px;padding:10px 14px}
+.pf-poziv{grid-column:1/-1;background:var(--zuto);color:#111;font-size:18px!important;min-height:58px!important}
+.pf-poziv:hover{background:#ffe24d}
+.pf-viber{background:#665cac;color:#fff}
+.pf-viber:hover{background:#756bbd}
+.pf-wa{background:#25d366;color:#08240f}
+.pf-wa:hover{background:#3be078}
+.pf-sms{background:var(--bg3);color:var(--tekst);box-shadow:inset 0 0 0 1px var(--linija2)}
+.pf-sms:hover,.dugme.tiho:hover{box-shadow:inset 0 0 0 1px var(--zuto)}
+.dugme.tiho{background:transparent;color:var(--tekst);box-shadow:inset 0 0 0 1px var(--linija2)}
+.pf-status{margin:12px 0 0;font-size:14px;color:var(--meko)}
+.dg-ispocetka{margin-top:6px;color:var(--meko);font-size:15px;min-height:44px}
+.dg-ispocetka:hover{color:var(--tekst)}
+.dg[data-hitnost=odmah] .pf-poziv{background:var(--crveno);color:#fff;min-height:66px!important;font-size:20px!important;animation:zvoni 1.8s ease-out infinite}
+@keyframes zvoni{0%{box-shadow:0 0 0 0 rgba(255,74,61,.6)}70%,100%{box-shadow:0 0 0 14px rgba(255,74,61,0)}}
+
+/* traka sa trakama */
+.traka-trake{height:14px;background:var(--trake);opacity:.9}
+
+/* usluge */
+.usluge-mreza{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.usluga{position:relative;display:flex;flex-direction:column;gap:12px;padding:22px 20px 20px;min-height:230px;background:var(--bg2);border:1px solid var(--linija);border-radius:16px;text-decoration:none;transition:border-color .2s,transform .2s,background .2s}
+a.usluga:hover{border-color:var(--zuto);transform:translateY(-3px);background:#202125}
+.usluga .br{position:absolute;top:20px;right:20px;font:500 12px var(--mono);color:#6d7077}
+.usluga .ik{width:36px;height:36px;color:var(--zuto)}
+.usluga h3{font-size:30px;margin-top:auto}
+.usluga p{margin:0;color:var(--meko);font-size:15.5px;line-height:1.45}
+.usluga .vodic{display:inline-flex;align-items:center;gap:6px;font:700 12px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--zuto)}
+.usluga .vodic .ik{width:16px;height:16px}
+
+/* cenovnik kao svetleća tabla */
+.cene{background:var(--bg4);border-block:1px solid var(--linija)}
+.cen-trazi{display:flex;align-items:center;gap:10px;max-width:560px;margin-bottom:22px;padding:0 16px;background:var(--bg2);border:1px solid var(--linija2);border-radius:12px}
+.cen-trazi:focus-within{border-color:var(--zuto);box-shadow:0 0 0 3px rgba(255,212,0,.2)}
+.cen-trazi .ik{color:var(--zuto)}
+.cen-trazi input{flex:1;min-height:56px;background:none;border:0;outline:none;font-size:17px}
+.cen-grupe{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.cen-grupa{background-color:#141518;background-image:radial-gradient(rgba(255,255,255,.04) 1px,transparent 1.3px);background-size:6px 6px;border:1px solid var(--linija);border-radius:16px;padding:20px 22px 10px}
+.cen-grupa h3{display:flex;align-items:center;gap:12px;font-size:26px;font-weight:900;margin-bottom:6px}
+.cen-grupa h3::after{content:'';flex:1;height:1px;background:var(--linija2)}
+.cen-red{padding:13px 0;border-bottom:1px dashed #34363c}
+.cen-red:last-child{border-bottom:0}
+.cen-naziv{font-weight:600}
+.cen-naziv small{margin-top:2px;color:var(--meko);opacity:1}
+.cen-iznos{font:700 17px var(--mono);color:var(--zuto);text-shadow:0 0 16px rgba(255,212,0,.45)}
+.cen-prazno{margin:6px 0 0;padding:14px 16px;border-radius:12px;background:var(--bg2);color:var(--zuto);font-weight:600}
+.cen-nap{margin:18px 0 0;color:var(--meko);font-size:14.5px}
+
+/* pravila: žuti pojas */
+.pravila{background:var(--zuto);color:#111214;--fokus:#111214}
+.pravila h2{color:#111214}
+.pravila .gore{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.pravila .gore p{margin:0;font:700 13px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.pravila-mreza{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(26px,4vw,46px);border-top:3px solid #111214}
+.pravila-mreza>div{padding:24px 24px 0 0}
+.pravila-mreza>div+div{padding-left:24px;border-left:1px solid rgba(17,18,20,.25)}
+.pravila .ik{width:36px;height:36px;margin-bottom:16px}
+.pravila h3{font-size:32px;margin-bottom:10px}
+.pravila p{margin:0;font-weight:500;line-height:1.45}
+
+/* kako */
+.kako-lista{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:k}
+.kako-lista li{counter-increment:k;border-top:1px solid var(--linija2);padding-top:18px}
+.kako-lista li::before{content:counter(k,decimal-leading-zero);display:block;margin-bottom:18px;font:900 104px/.8 var(--naslov);color:transparent;-webkit-text-stroke:1.5px var(--zuto)}
+.kako-lista h3{font-size:30px;margin-bottom:8px}
+.kako-lista p{margin:0;color:var(--meko)}
+
+/* gde dolazimo */
+.gde{background:var(--bg4);border-block:1px solid var(--linija)}
+.gde-mreza{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(30px,6vw,88px);align-items:center}
+.radar{width:min(100%,420px);margin-top:34px;overflow:visible}
+.r-prsten{fill:none;stroke:#2f3136;stroke-width:1.2}
+.r-spolja{stroke-dasharray:4 6}
+.r-osa{stroke:#25272b}
+.r-snop{transform-origin:120px 120px;animation:krug 5s linear infinite}
+@keyframes krug{to{transform:rotate(360deg)}}
+.r-centar{fill:var(--zuto)}
+.r-tacka{fill:var(--zuto);animation:trep 2.8s ease-in-out infinite}
+.r-prig{fill:none;stroke:var(--zuto);stroke-width:1.4}
+.r-tekst{font:700 11px var(--mono);fill:var(--zuto);text-anchor:middle;letter-spacing:.14em}
+.pokr-polje{display:flex;align-items:center;gap:10px;padding:0 16px;background:var(--bg2);border:1px solid var(--linija2);border-radius:14px}
+.pokr-polje:focus-within{border-color:var(--zuto);box-shadow:0 0 0 3px rgba(255,212,0,.2)}
+.pokr-polje .ik{color:var(--zuto)}
+.pokr-polje input{flex:1;min-height:60px;background:none;border:0;outline:none;font-size:18px}
+.pokr-rez{margin:14px 0 26px;padding:14px 16px 14px 18px;border-radius:12px;background:var(--bg2);border-left:4px solid var(--linija2);min-height:52px}
+.pokr[data-rezultat=gradska] .pokr-rez{border-left-color:#22c55e}
+.pokr[data-rezultat=prigradska] .pokr-rez{border-left-color:var(--zuto)}
+.pokr[data-rezultat=nepoznato] .pokr-rez{border-left-color:#8a8c93}
+.pokr-liste{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}
+.pokr-n{margin:0 0 10px;font:700 12px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--meko)}
+.pokr-opstine{display:flex;flex-wrap:wrap;gap:6px}
+.pokr-opstine li{padding:6px 12px;border:1px solid var(--linija2);border-radius:999px;font-size:15px;transition:background .2s,color .2s}
+.pokr-prig li{border-style:dashed;color:var(--meko)}
+.pokr-opstine li[data-izabrana]{background:var(--zuto);border-color:var(--zuto);color:#111;border-style:solid}
+
+/* ko smo */
+.mi-mreza{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,88px);align-items:center}
+.mi-tekst p{color:#d6d7db;font-size:18px;max-width:44ch}
+.mi-tekst .novi{display:inline-flex;align-items:center;gap:10px;margin-top:8px;padding:10px 14px;border-radius:10px;background:var(--bg2);border:1px solid var(--linija2);color:var(--tekst);font-size:16px}
+.mi-tekst .novi .ik{color:var(--zuto)}
+.ljudi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.covek{background:var(--bg2);border:1px solid var(--linija);border-radius:18px;padding:14px}
+.slika-mesto{aspect-ratio:4/5;display:grid;place-content:center;justify-items:center;gap:10px;text-align:center;border:2px dashed var(--linija2);border-radius:12px;color:#8a8d94;font:600 12px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.06em;background:repeating-linear-gradient(-45deg,transparent 0 14px,rgba(255,255,255,.025) 14px 28px)}
+.slika-mesto .ik{width:34px;height:34px;color:#5a5d63}
+.covek h3{font-size:30px;margin:14px 4px 2px}
+.covek p{margin:0 4px 4px;color:var(--meko);font-size:15px}
+
+/* pitanja */
+.pitanja-mreza{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,6vw,88px);align-items:start}
+.pitanja-mreza .opis{color:var(--meko);font-size:18px;max-width:30ch}
+.pit{border-top:1px solid var(--linija2)}
+.pit details{border-bottom:1px solid var(--linija2)}
+.pit summary{align-items:center;min-height:64px;padding:16px 0;font-weight:700;font-size:clamp(18px,1.5vw,20px);line-height:1.3}
+.pit summary:hover{color:var(--zuto)}
+.pit summary::after{color:var(--zuto);flex:none}
+.pit p{margin:0 0 20px;color:#cfd0d4;max-width:62ch}
+
+/* podnožje */
+.podnozje{position:relative;background:var(--bg4);border-top:1px solid var(--linija);padding:0 max(5vw,16px) clamp(28px,4vw,44px)}
+.podnozje::before{content:'';position:absolute;left:0;right:0;top:0;height:10px;background:var(--trake)}
+.pod-unutra{max-width:1240px;margin:auto;padding-top:clamp(48px,6vw,80px)}
+.pod-rec{display:block;font:900 clamp(78px,15.5vw,236px)/.8 var(--naslov);text-transform:uppercase;letter-spacing:-.005em;color:transparent;-webkit-text-stroke:1.5px #3b3d43;margin-bottom:clamp(28px,4vw,48px);user-select:none}
+.pod-kolone{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-bottom:28px;border-bottom:1px solid var(--linija)}
+.pod-kolone p{margin:0}
+.pod-kolone .n{margin-bottom:8px;font:700 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--meko)}
+.pod-kolone a{font-weight:700;color:var(--zuto);text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
+.pod-kolone b.vat{font:900 34px/1 var(--naslov);color:var(--crveno)}
+.napomena{margin:20px 0 0;color:#8a8d94;font-size:14px;max-width:80ch}
+
+/* traka na telefonu */
+@media (max-width:760px){
+ .traka-tel{grid-template-columns:1.35fr 1fr 1.35fr;background:rgba(17,18,20,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--linija2)}
+ .traka-tel a{border-radius:12px;background:var(--bg3);color:var(--tekst);box-shadow:inset 0 0 0 1px var(--linija2)}
+ .traka-tel a:first-child{background:var(--zuto);color:#111;box-shadow:none;flex-direction:row;gap:8px;font-size:16px}
+ .traka-tel a.glavni{box-shadow:inset 0 0 0 1.5px var(--zuto);font-size:14px;gap:6px}
+ .traka-tel a.glavni .ik{color:var(--zuto)}
+}
+
+@media (max-width:1100px){
+ .prvi-mreza{grid-template-columns:minmax(0,1fr)}
+ .kartica{max-width:680px}
+ .tabla{display:none}
+ .usluge-mreza{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pravila-mreza{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pravila-mreza>div:nth-child(3){padding-left:0;border-left:0}
+ .pravila-mreza>div:nth-child(n+3){margin-top:12px}
+ .kako-lista{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:34px}
+}
+@media (max-width:900px){
+ .meni,.zag .sada{display:none}
+ .zag-desno{margin-left:auto}
+ .sekcija-vrh,.gde-mreza,.mi-mreza,.pitanja-mreza{grid-template-columns:minmax(0,1fr)}
+ .cen-grupe{grid-template-columns:minmax(0,1fr)}
+ .radar{display:none}
+ .pod-kolone{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:760px){
+ body{font-size:16.5px}
+ .zag{min-height:62px;gap:12px}
+ .logo{font-size:27px}
+ .logo .znak{width:26px;height:26px}
+ .zag .dugme.mali span{display:none}
+ .zag .dugme.mali{width:48px;padding:0}
+ .prvi{padding-top:22px}
+ .nadnaslov{margin-bottom:16px}
+ .nadnaslov .nn-grad{display:none}
+ .uvod{margin:16px 0 20px;font-size:18px}
+ .prvi-dugmad{display:grid;grid-template-columns:minmax(0,1fr) 64px}
+ .prvi-dugmad .dugme{white-space:nowrap}
+ .prvi-dugmad .obrub{padding:0}
+ .prvi-dugmad .obrub span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .dugme.veliko{min-height:60px;font-size:18px;padding:12px 18px}
+ .cinjenice{margin-top:22px}
+ .cinjenice b{font-size:26px}
+ .cinjenice span{font-size:13px}
+ .cinjenice li+li{padding-left:10px}
+ .kartica{margin-inline:-6px;border-radius:18px}
+ .kartica-vrh{padding:16px 16px 0}
+ .kartica-vrh p{display:none}
+ .dg{padding:10px 14px 18px}
+ .dg-napredak{gap:8px}
+ .dg-napredak li:not([aria-current]){font-size:0;gap:0}
+ .dg-izbori-start .dg-izbor{min-height:112px;font-size:15.5px;padding:12px}
+ .usluge-mreza{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+ .usluga{min-height:0;padding:16px 14px;gap:10px}
+ .usluga .br{top:14px;right:14px}
+ .usluga h3{font-size:24px;margin-top:4px}
+ .usluga p{font-size:14.5px}
+ .usluga .ik{width:30px;height:30px}
+ .cen-grupa{padding:16px 16px 6px}
+ .pravila-mreza{grid-template-columns:minmax(0,1fr)}
+ .pravila-mreza>div,.pravila-mreza>div+div{padding:20px 0;border-left:0;border-bottom:1px solid rgba(17,18,20,.25);margin:0}
+ .pravila-mreza>div:last-child{border-bottom:0}
+ .kako-lista{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px 14px}
+ .kako-lista li::before{font-size:76px;margin-bottom:12px}
+ .kako-lista h3{font-size:25px}
+ .kako-lista p{font-size:15px}
+ .pokr-liste{grid-template-columns:minmax(0,1fr);gap:16px}
+ .covek h3{font-size:25px}
+ .pod-kolone{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 14px}
+}
+@media (max-width:359px){
+ .usluge-mreza{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sr_RS">
+<meta property="og:site_name" content="Predlog sajta za električarski servis">
+<meta property="og:title" content="Osigurač · električari u Beogradu, hitno 0–24">
+<meta property="og:description" content="Osigurač: električari u Beogradu. Hitne popravke isti dan, cena pre posla, čisto za sobom. Kliknite šta se desilo i pošaljite nam poruku.">
+<meta property="og:url" content="https://dusanpauckovic-design.github.io/elektro-predlog-dezurni/">
+<meta property="og:image" content="https://dusanpauckovic-design.github.io/elektro-predlog-dezurni/zajednicko/deljenje.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header class="zaglavlje"><div class="zag">
+  <a class="logo" href="#vrh" aria-label="Osigurač, na početak"><svg class="znak" viewBox="0 0 40 40" aria-hidden="true"><rect x="8" y="1.5" width="24" height="37" rx="4.5" fill="#ffd400"/><rect x="13.5" y="8" width="13" height="17" rx="2.5" fill="#111214"/><rect x="16" y="10.5" width="8" height="7.5" rx="1.5" fill="#ffd400"/><path d="M14 31.5h12" stroke="#111214" stroke-width="2.6" stroke-linecap="round"/></svg><span>Osigurač</span></a>
+  <nav class="meni" aria-label="Glavni meni"><a href="#kvar">Šta se desilo</a><a href="#usluge">Usluge</a><a href="#cene">Cene</a><a href="#gde">Gde dolazimo</a><a href="#pitanja">Pitanja</a></nav>
+  <div class="zag-desno"><span class="sada" data-sada><i></i><span>Pon–sub 7–21 h</span></span><a class="dugme z mali" data-pozovi href="tel:" aria-label="Pozovite nas: 06x xxx xx xx"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 3.5h3.6l1.9 4.8-2.4 1.5a11.5 11.5 0 0 0 5.9 5.9l1.5-2.4 4.8 1.9v3.6a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 3.2 5.7a2 2 0 0 1 2-2.2z"/></g></svg><span>06x xxx xx xx</span></a></div>
+</div></header>
+
+<main id="vrh">
+<section class="band prvi" id="kvar" aria-labelledby="naslov">
+  <div class="unutra prvi-mreza">
+    <div class="prvi-tekst">
+      <p class="nadnaslov"><span class="sada" data-sada><i></i><span>Pon–sub 7–21 h</span></span><span class="nn-grad">Beograd · sve gradske opštine</span></p>
+      <h1 id="naslov"><span>Električar.</span><span class="zuto">Odmah.</span></h1>
+      <p class="uvod">Dežurni električari za ceo Beograd. Hitne kvarove gledamo isti dan. Cenu kažemo pre posla.</p>
+      <div class="prvi-dugmad">
+        <a class="dugme z veliko" data-pozovi href="tel:"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 3.5h3.6l1.9 4.8-2.4 1.5a11.5 11.5 0 0 0 5.9 5.9l1.5-2.4 4.8 1.9v3.6a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 3.2 5.7a2 2 0 0 1 2-2.2z"/></g></svg><span>Pozovi 06x xxx xx xx</span></a>
+        <a class="dugme obrub veliko" data-viber-direkt href="viber://forward"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8c5.3 0 8.4 2.6 8.4 7.7s-3.1 7.7-8.4 7.7c-.8 0-1.6-.1-2.4-.2L6 21v-3.9c-1.8-1.3-2.4-3.5-2.4-6.6 0-5.1 3.1-7.7 8.4-7.7z"/><path d="M9.3 7.8c.1 2.9 2.1 5.4 5.2 6l1-1.2-1.6-1.1-.8.6c-1.1-.4-2-1.4-2.4-2.5l.6-.8-1.1-1.6z"/></g></svg><span>Viber</span></a>
+      </div>
+      <ul class="cinjenice">
+        <li><b>Isti dan</b><span>za hitne kvarove</span></li>
+        <li><b>2.000 din</b><span>izlazak u gradu</span></li>
+        <li><b>0–24</b><span>hitno, uz doplatu</span></li>
+      </ul>
+      <svg class="tabla" viewBox="0 0 308 86" aria-hidden="true"><g transform="translate(0 0)"><rect x="2" y="1" width="28" height="62" rx="4" class="t-telo"/><rect x="9" y="9" width="14" height="21" rx="3" class="t-ok"/><text x="16" y="80" class="t-br">F1</text></g><g transform="translate(34 0)"><rect x="2" y="1" width="28" height="62" rx="4" class="t-telo"/><rect x="9" y="9" width="14" height="21" rx="3" class="t-ok"/><text x="16" y="80" class="t-br">F2</text></g><g transform="translate(68 0)"><rect x="2" y="1" width="28" height="62" rx="4" class="t-telo"/><rect x="9" y="9" width="14" height="21" rx="3" class="t-ok"/><text x="16" y="80" class="t-br">F3</text></g><g transform="translate(102 0)"><rect x="2" y="1" width="28" height="62" rx="4" class="t-telo"/><rect x="9" y="9" width="14" height="21" rx="3" class="t-ok"/><text x="16" y="80" class="t-br">F4</text></g><g transform="translate(136 0)"><rect x="2" y="1" width="28" height="62" rx="4" class="t-telo"/><rect x="9" y="9" width="14" height="21" rx="3" class="t-ok"/><text x="16" y="80" class="t-br">F5</text></g><g transform="translate(170 0)"><rect x="2" y="1" width="28" height="62" rx="4" class="t-telo"/><rect x="9" y="33" width="14" height="21" rx="3" class="t-pao"/><text x="16" y="80" class="t-br">F6</text></g><g transform="translate(204 0)"><rect x="2" y="1" width="28" height="62" rx="4" class="t-telo"/><rect x="9" y="9" width="14" height="21" rx="3" class="t-ok"/><text x="16" y="80" class="t-br">F7</text></g><g transform="translate(238 0)"><rect x="2" y="1" width="28" height="62" rx="4" class="t-telo"/><rect x="9" y="9" width="14" height="21" rx="3" class="t-ok"/><text x="16" y="80" class="t-br">F8</text></g><g transform="translate(272 0)"><rect x="2" y="1" width="28" height="62" rx="4" class="t-telo"/><rect x="9" y="9" width="14" height="21" rx="3" class="t-ok"/><text x="16" y="80" class="t-br">F9</text></g></svg>
+    </div>
+    <div class="kartica">
+      <div class="kartica-vrh"><h2>Vodič kroz kvar</h2><p>3 koraka · bez prijave</p></div>
+      <div class="dg" data-dijagnoza>
+  <div class="dg-vrh"><ol class="dg-napredak" aria-label="Koraci"><li data-k="1" aria-current="step"><span>1</span> Šta se desilo</li><li data-k="2"><span>2</span> Detalji</li><li data-k="3"><span>3</span> Šta sada</li></ol><button type="button" class="dg-nazad" data-nazad hidden><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></g></svg><span>Nazad</span></button></div>
+  <div class="dg-ekrani"><section class="dg-ekran" data-ekran="start" aria-labelledby="dg-start-n"><h3 class="dg-pitanje" id="dg-start-n" tabindex="-1">Šta se desilo?</h3><div class="dg-izbori dg-izbori-start"><button type="button" class="dg-izbor dg-izbor-hitno" data-ide="r-opasno" data-kvar="opasno" data-odgovor="Varniči, greje se ili miriše na paljevinu"><svg class="ik dg-ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H13z"/></g></svg><span>Varniči, greje se ili miriše na paljevinu</span><svg class="ik dg-str" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></button><button type="button" class="dg-izbor" data-ide="nestalo" data-kvar="nestalo" data-odgovor="Nestalo je struje"><svg class="ik dg-ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.6 1 2.5h6c0-.9.2-1.7 1-2.5A6 6 0 0 0 12 3z"/><path d="M3.5 3.5l17 17"/></g></svg><span>Nestalo je struje</span><svg class="ik dg-str" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></button><button type="button" class="dg-izbor" data-ide="iskace" data-kvar="iskace" data-odgovor="Iskače osigurač ili FID"><svg class="ik dg-ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2"/><rect x="9.5" y="6.5" width="5" height="8" rx="1"/><path d="M12 6.5v4"/><path d="M9 18h6"/></g></svg><span>Iskače osigurač ili FID</span><svg class="ik dg-str" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></button><button type="button" class="dg-izbor" data-ide="r-ne-radi" data-kvar="ne-radi" data-odgovor="Ne radi utičnica, prekidač ili svetlo"><svg class="ik dg-ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="8.6" cy="12" r="1.3"/><circle cx="15.4" cy="12" r="1.3"/><path d="M12 3v2.6M12 18.4V21"/></g></svg><span>Ne radi utičnica, prekidač ili svetlo</span><svg class="ik dg-str" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></button><button type="button" class="dg-izbor" data-ide="ugradnja" data-kvar="ugradnja" data-odgovor="Treba nešto ugraditi ili priključiti"><svg class="ik dg-ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.6 1 2.5h6c0-.9.2-1.7 1-2.5A6 6 0 0 0 12 3z"/><path d="M12 7.5l-1.5 3h3L12 13.5"/></g></svg><span>Treba nešto ugraditi ili priključiti</span><svg class="ik dg-str" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></button><button type="button" class="dg-izbor" data-ide="r-tabla" data-kvar="tabla" data-odgovor="Stara tabla sa topljivim osiguračima"><svg class="ik dg-ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3.5" width="18" height="17" rx="2"/><path d="M3 8h18"/><path d="M7 11v4.5M10.3 11v4.5M13.7 11v4.5M17 11v4.5"/></g></svg><span>Stara tabla sa topljivim osiguračima</span><svg class="ik dg-str" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></button><button type="button" class="dg-izbor" data-ide="renoviranje" data-kvar="renoviranje" data-odgovor="Renoviram: treba nova instalacija"><svg class="ik dg-ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M12.6 11.5l-2.1 3.2h3l-2.1 3.3"/></g></svg><span>Renoviram: treba nova instalacija</span><svg class="ik dg-str" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></button><button type="button" class="dg-izbor" data-ide="r-punjac" data-kvar="punjac" data-odgovor="Punjač za električni auto"><svg class="ik dg-ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 16.5v-3l1.6-4.4A2 2 0 0 1 7 7.8h7.6a2 2 0 0 1 1.9 1.3l1.6 4.4v3z"/><path d="M6 19.5v-3M15.6 19.5v-3"/><circle cx="7.4" cy="13.4" r=".9"/><circle cx="14.2" cy="13.4" r=".9"/><path d="M18.1 11.5h1.4a1.5 1.5 0 0 1 1.5 1.5v3"/><path d="M20 4v3M22 4v3M19.5 7h3v1.5a1.5 1.5 0 0 1-3 0z"/></g></svg><span>Punjač za električni auto</span><svg class="ik dg-str" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></button></div></section><section class="dg-ekran" data-ekran="nestalo" hidden aria-labelledby="dg-nestalo-n"><p class="dg-kontekst" data-kontekst></p><h3 class="dg-pitanje" id="dg-nestalo-n" tabindex="-1">Gde nema struje?</h3><div class="dg-izbori"><button type="button" class="dg-izbor" data-ide="nestalo-ceo" data-odgovor="U celom stanu ili kući" data-poruka-tekst="u celom stanu"><span>U celom stanu ili kući</span><svg class="ik dg-str" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></button><button type="button" class="dg-izbor" data-ide="r-deo" data-odgovor="Samo u delu stana" data-poruka-tekst="samo u delu stana"><span>Samo u delu stana</span><svg class="ik dg-str" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></button></div></section><section class="dg-ekran" data-ekran="nestalo-ceo" hidden aria-labelledby="dg-nestalo-ceo-n"><p class="dg-kontekst" data-kontekst></p><h3 class="dg-pitanje" id="dg-nestalo-ceo-n" tabindex="-1">Da li komšije imaju struju?</h3><div class="dg-izbori"><button type="button" class="dg-izbor" data-ide="r-mreza" data-odgovor="Nemaju ni oni" data-poruka-tekst="nemaju ni komšije"><span>Nemaju ni oni</span><svg class="ik dg-str" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></button><button type="button" class="dg-izbor" data-ide="r-glavni" data-odgovor="Imaju, samo kod mene nema" data-poruka-tekst="komšije imaju struju"><span>Imaju, samo kod mene nema</span><svg class="ik dg-str" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></button><button type="button" class="dg-izbor" data-ide="r-proveri" data-odgovor="Ne znam" data-poruka-tekst="ne znam za komšije"><span>Ne znam</span><svg class="ik dg-str" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></button></div></section><section class="dg-ekran" data-ekran="iskace" hidden aria-labelledby="dg-iskace-n"><p class="dg-kontekst" data-kontekst></p><h3 class="dg-pitanje" id="dg-iskace-n" tabindex="-1">Kada iskače?</h3><div class="dg-izbori"><button type="button" class="dg-izbor" data-ide="r-uredjaj" data-odgovor="Kad uključim jedan određeni uređaj" data-poruka-tekst="kad uključim jedan uređaj"><span>Kad uključim jedan određeni uređaj</span><svg class="ik dg-str" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></button><button type="button" class="dg-izbor" data-ide="r-sam" data-odgovor="Sam od sebe, bez razloga" data-poruka-tekst="sam od sebe"><span>Sam od sebe, bez razloga</span><svg class="ik dg-str" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></button><button type="button" class="dg-izbor" data-ide="r-preopterecenje" data-odgovor="Kad radi više stvari odjednom" data-poruka-tekst="kad radi više stvari odjednom"><span>Kad radi više stvari odjednom</span><svg class="ik dg-str" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></button></div></section><section class="dg-ekran" data-ekran="ugradnja" hidden aria-labelledby="dg-ugradnja-n"><p class="dg-kontekst" data-kontekst></p><h3 class="dg-pitanje" id="dg-ugradnja-n" tabindex="-1">Šta treba?</h3><div class="dg-izbori"><button type="button" class="dg-izbor" data-ide="r-luster" data-odgovor="Luster ili plafonjera" data-poruka-tekst="luster ili plafonjera"><span>Luster ili plafonjera</span><svg class="ik dg-str" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></button><button type="button" class="dg-izbor" data-ide="r-led" data-odgovor="LED rasveta" data-poruka-tekst="LED rasveta"><span>LED rasveta</span><svg class="ik dg-str" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></button><button type="button" class="dg-izbor" data-ide="r-uticnice" data-odgovor="Nove utičnice ili prekidači" data-poruka-tekst="nove utičnice ili prekidači"><span>Nove utičnice ili prekidači</span><svg class="ik dg-str" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></button><button type="button" class="dg-izbor" data-ide="r-prikljucak" data-odgovor="Bojler, šporet ili klima" data-poruka-tekst="priključak za bojler, šporet ili klimu"><span>Bojler, šporet ili klima</span><svg class="ik dg-str" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></button></div></section><section class="dg-ekran" data-ekran="renoviranje" hidden aria-labelledby="dg-renoviranje-n"><p class="dg-kontekst" data-kontekst></p><h3 class="dg-pitanje" id="dg-renoviranje-n" tabindex="-1">Koliko je velik stan ili kuća?</h3><div class="dg-klizac"><label for="dg-m2"><output data-m2>55</output> m²</label><input type="range" id="dg-m2" min="20" max="200" step="5" value="55" data-klizac><p class="dg-procena" data-procena></p><button type="button" class="dugme dg-dalje" data-ide="r-renoviranje" data-odgovor-klizac>Dalje <svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></button></div></section><section data-hitnost="odmah" class="dg-ekran dg-ishod" data-ekran="r-opasno" hidden aria-labelledby="dg-r-opasno-n"><p class="dg-hitnost dg-h-odmah"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20.5h20z"/><path d="M12 9.5v5M12 17.5v.3"/></g></svg><b>Opasno</b><span>Prvo bezbednost, pa poziv.</span></p><h3 class="dg-pitanje" id="dg-r-opasno-n" tabindex="-1">Ne dirajte ništa. Prvo isključite struju.</h3><ol class="dg-saveti"><li>Ne dirajte utičnicu, prekidač ni uređaj.</li><li>Na tabli spustite osigurač za taj deo stana. Ako ne znate koji je, spustite glavni.</li><li>Ako ima dima ili plamena, izađite i pozovite vatrogasce na <b>193</b>.</li><li>Kad je bezbedno, pozovite nas. Dolazimo isti dan.</li></ol><div class="dg-cene"><p class="dg-cene-n">Okvirne cene</p><ul><li><span>Hitan izlazak, isti dan<small>izlazak i pregled</small></span><b>4.000 din</b></li><li><span>Noću, nedeljom i praznikom<small>izlazak i pregled, 21–7 h</small></span><b>6.000 din</b></li></ul></div></section><section data-hitnost="mreza" class="dg-ekran dg-ishod" data-ekran="r-mreza" hidden aria-labelledby="dg-r-mreza-n"><p class="dg-hitnost dg-h-mreza"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.6 1 2.5h6c0-.9.2-1.7 1-2.5A6 6 0 0 0 12 3z"/><path d="M3.5 3.5l17 17"/></g></svg><b>Nije do vas</b><span>Liči na kvar na mreži Elektrodistribucije.</span></p><h3 class="dg-pitanje" id="dg-r-mreza-n" tabindex="-1">Verovatno je kvar na mreži, ne kod vas.</h3><ol class="dg-saveti"><li>Proverite da li je za vašu ulicu najavljeno isključenje.</li><li>Kvar na mreži prijavite Elektrodistribuciji. To je njihov posao i ne plaća se.</li><li>Izvucite računar i televizor iz struje, da ih ne udari napon kad struja dođe.</li><li>Ako komšije dobiju struju, a vi ne, javite nam se.</li></ol><a class="dg-link" href="https://elektrodistribucija.rs/" target="_blank" rel="noopener">Elektrodistribucija Srbije: isključenja i kvarovi <svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></a></section><section data-hitnost="danas" class="dg-ekran dg-ishod" data-ekran="r-glavni" hidden aria-labelledby="dg-r-glavni-n"><p class="dg-hitnost dg-h-danas"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.2l3.2 2"/></g></svg><b>Danas</b><span>Treba pogledati danas ili sutra.</span></p><h3 class="dg-pitanje" id="dg-r-glavni-n" tabindex="-1">Pogledajte tablu, u stanu i kod brojila.</h3><ol class="dg-saveti"><li>Na tabli u stanu pogledajte da li je neki osigurač ili FID sklopka spuštena.</li><li>Proverite i osigurače kod brojila, u hodniku ili na fasadi.</li><li>Podignite ga jednom. Ako drži, rešeno je.</li><li>Ako odmah opet padne, ne podižite ga ponovo. Nešto je u kvaru: pozovite nas.</li></ol><div class="dg-cene"><p class="dg-cene-n">Okvirne cene</p><ul><li><span>Izlazak i pregled<small>ne plaća se posebno ako odmah radimo</small></span><b>2.000 din</b></li><li><span>Hitan izlazak, isti dan<small>izlazak i pregled</small></span><b>4.000 din</b></li></ul></div></section><section data-hitnost="danas" class="dg-ekran dg-ishod" data-ekran="r-proveri" hidden aria-labelledby="dg-r-proveri-n"><p class="dg-hitnost dg-h-danas"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.2l3.2 2"/></g></svg><b>Danas</b><span>Treba pogledati danas ili sutra.</span></p><h3 class="dg-pitanje" id="dg-r-proveri-n" tabindex="-1">Prvo proverite da li struje ima kod drugih.</h3><ol class="dg-saveti"><li>Pogledajte da li gori svetlo na stepeništu ili kod komšija preko puta.</li><li>Ako nema nigde, kvar je na mreži i rešava ga Elektrodistribucija.</li><li>Ako drugi imaju struju, pogledajte tablu u stanu i osigurače kod brojila.</li><li>Ako osigurač odmah opet padne, ne podižite ga ponovo. Pozovite nas.</li></ol><div class="dg-cene"><p class="dg-cene-n">Okvirne cene</p><ul><li><span>Izlazak i pregled<small>ne plaća se posebno ako odmah radimo</small></span><b>2.000 din</b></li><li><span>Hitan izlazak, isti dan<small>izlazak i pregled</small></span><b>4.000 din</b></li></ul></div></section><section data-hitnost="danas" class="dg-ekran dg-ishod" data-ekran="r-deo" hidden aria-labelledby="dg-r-deo-n"><p class="dg-hitnost dg-h-danas"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.2l3.2 2"/></g></svg><b>Danas</b><span>Treba pogledati danas ili sutra.</span></p><h3 class="dg-pitanje" id="dg-r-deo-n" tabindex="-1">Nađite koji osigurač je pao.</h3><ol class="dg-saveti"><li>Na tabli potražite spušten osigurač.</li><li>Izvucite iz utičnica uređaje u tom delu stana.</li><li>Podignite osigurač. Ako drži, uključujte uređaje jedan po jedan: onaj posle kog padne je u kvaru.</li><li>Ako pada i kad ništa nije uključeno, kvar je u instalaciji. Pozovite nas.</li></ol><div class="dg-cene"><p class="dg-cene-n">Okvirne cene</p><ul><li><span>Izlazak i pregled<small>ne plaća se posebno ako odmah radimo</small></span><b>2.000 din</b></li><li><span>Traženje kvara u zidu<small>bez nepotrebnog rušenja</small></span><b>od 3.000 din</b></li></ul></div></section><section data-hitnost="termin" class="dg-ekran dg-ishod" data-ekran="r-uredjaj" hidden aria-labelledby="dg-r-uredjaj-n"><p class="dg-hitnost dg-h-termin"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 2.8v4.4M16 2.8v4.4"/></g></svg><b>Nije hitno</b><span>Dogovorimo termin koji vama odgovara.</span></p><h3 class="dg-pitanje" id="dg-r-uredjaj-n" tabindex="-1">Verovatno je kvar u tom uređaju.</h3><ol class="dg-saveti"><li>Ne uključujte taj uređaj dok se ne proveri.</li><li>Ostalo u stanu možete normalno da koristite.</li><li>Dođemo i izmerimo da li je kvar u uređaju ili u priključku.</li></ol><div class="dg-cene"><p class="dg-cene-n">Okvirne cene</p><ul><li><span>Izlazak i pregled<small>ne plaća se posebno ako odmah radimo</small></span><b>2.000 din</b></li><li><span>Priključak bojlera ili šporeta</span><b>3.000 din</b></li></ul></div></section><section data-hitnost="danas" class="dg-ekran dg-ishod" data-ekran="r-sam" hidden aria-labelledby="dg-r-sam-n"><p class="dg-hitnost dg-h-danas"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.2l3.2 2"/></g></svg><b>Danas</b><span>Treba pogledati danas ili sutra.</span></p><h3 class="dg-pitanje" id="dg-r-sam-n" tabindex="-1">Negde struja curi, najčešće zbog vlage.</h3><ol class="dg-saveti"><li>Najčešći krivci su kupatilo, terasa i spoljna svetla.</li><li>FID sklopku ne premošćujte i ne isključujte trajno. Ona vas štiti od strujnog udara.</li><li>Pozovite nas: pronaći ćemo gde curi i popraviti.</li></ol><div class="dg-cene"><p class="dg-cene-n">Okvirne cene</p><ul><li><span>Izlazak i pregled<small>ne plaća se posebno ako odmah radimo</small></span><b>2.000 din</b></li><li><span>Traženje kvara u zidu<small>bez nepotrebnog rušenja</small></span><b>od 3.000 din</b></li></ul></div></section><section data-hitnost="termin" class="dg-ekran dg-ishod" data-ekran="r-preopterecenje" hidden aria-labelledby="dg-r-preopterecenje-n"><p class="dg-hitnost dg-h-termin"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 2.8v4.4M16 2.8v4.4"/></g></svg><b>Nije hitno</b><span>Dogovorimo termin koji vama odgovara.</span></p><h3 class="dg-pitanje" id="dg-r-preopterecenje-n" tabindex="-1">Instalacija ne može da izdrži sve odjednom.</h3><ol class="dg-saveti"><li>Ne uključujte bojler, šporet i grejalicu u isto vreme.</li><li>Ne stavljajte jači osigurač. Tada se žice pregrevaju, a to je opasno.</li><li>Rešenje je obično novo strujno kolo ili nova tabla. Dođemo, izmerimo i damo ponudu.</li></ol><div class="dg-cene"><p class="dg-cene-n">Okvirne cene</p><ul><li><span>Novo strujno kolo<small>rad</small></span><b>od 8.000 din</b></li><li><span>Nova razvodna tabla za stan<small>rad</small></span><b>od 10.000 din</b></li></ul></div></section><section data-hitnost="termin" class="dg-ekran dg-ishod" data-ekran="r-ne-radi" hidden aria-labelledby="dg-r-ne-radi-n"><p class="dg-hitnost dg-h-termin"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 2.8v4.4M16 2.8v4.4"/></g></svg><b>Nije hitno</b><span>Dogovorimo termin koji vama odgovara.</span></p><h3 class="dg-pitanje" id="dg-r-ne-radi-n" tabindex="-1">To je kratak posao.</h3><ol class="dg-saveti"><li>Prvo proverite sijalicu i osigurač.</li><li>Ako je utičnica nagorela, labava ili crna oko rupa, ne koristite je.</li><li>Ako ima još nešto što ne radi, recite nam. Sve sredimo u istom dolasku.</li></ol><div class="dg-cene"><p class="dg-cene-n">Okvirne cene</p><ul><li><span>Zamena utičnice<small>po komadu, svaka sledeća 1.000</small></span><b>2.000 din</b></li><li><span>Zamena prekidača<small>po komadu, svaki sledeći 1.000</small></span><b>2.000 din</b></li><li><span>Izlazak i pregled<small>ne plaća se posebno ako odmah radimo</small></span><b>2.000 din</b></li></ul></div></section><section data-hitnost="termin" class="dg-ekran dg-ishod" data-ekran="r-luster" hidden aria-labelledby="dg-r-luster-n"><p class="dg-hitnost dg-h-termin"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 2.8v4.4M16 2.8v4.4"/></g></svg><b>Nije hitno</b><span>Dogovorimo termin koji vama odgovara.</span></p><h3 class="dg-pitanje" id="dg-r-luster-n" tabindex="-1">Spremite luster, ostalo donosimo mi.</h3><ol class="dg-saveti"><li>Ako luster još nije kupljen, pošaljite nam link. Reći ćemo da li odgovara plafonu.</li><li>Ako je plafon viši od 3 metra, napišite nam.</li></ol><div class="dg-cene"><p class="dg-cene-n">Okvirne cene</p><ul><li><span>Luster ili plafonjera<small>po komadu</small></span><b>2.500 din</b></li><li><span>Izlazak i pregled<small>ne plaća se posebno ako odmah radimo</small></span><b>2.000 din</b></li></ul></div></section><section data-hitnost="termin" class="dg-ekran dg-ishod" data-ekran="r-led" hidden aria-labelledby="dg-r-led-n"><p class="dg-hitnost dg-h-termin"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 2.8v4.4M16 2.8v4.4"/></g></svg><b>Nije hitno</b><span>Dogovorimo termin koji vama odgovara.</span></p><h3 class="dg-pitanje" id="dg-r-led-n" tabindex="-1">LED rasveta: kažite nam gde i koliko.</h3><ol class="dg-saveti"><li>Izmerite dužinu, otprilike je dovoljno.</li><li>Pošaljite sliku prostora, pa vam predložimo traku, profil i napajanje.</li></ol><div class="dg-cene"><p class="dg-cene-n">Okvirne cene</p><ul><li><span>LED rasveta<small>zavisi od dužine</small></span><b>od 3.000 din</b></li><li><span>Izlazak i pregled<small>ne plaća se posebno ako odmah radimo</small></span><b>2.000 din</b></li></ul></div></section><section data-hitnost="termin" class="dg-ekran dg-ishod" data-ekran="r-uticnice" hidden aria-labelledby="dg-r-uticnice-n"><p class="dg-hitnost dg-h-termin"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 2.8v4.4M16 2.8v4.4"/></g></svg><b>Nije hitno</b><span>Dogovorimo termin koji vama odgovara.</span></p><h3 class="dg-pitanje" id="dg-r-uticnice-n" tabindex="-1">Nove utičnice tamo gde vam trebaju.</h3><ol class="dg-saveti"><li>Napišite koliko komada i u kojoj prostoriji.</li><li>Za kuhinju i kupatilo stavljamo posebno kolo i zaštitu, kako propisi traže.</li></ol><div class="dg-cene"><p class="dg-cene-n">Okvirne cene</p><ul><li><span>Nova utičnica sa kablom<small>štemovanje, kabl, kutija</small></span><b>od 3.500 din</b></li><li><span>Zamena utičnice<small>po komadu, svaka sledeća 1.000</small></span><b>2.000 din</b></li></ul></div></section><section data-hitnost="termin" class="dg-ekran dg-ishod" data-ekran="r-prikljucak" hidden aria-labelledby="dg-r-prikljucak-n"><p class="dg-hitnost dg-h-termin"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 2.8v4.4M16 2.8v4.4"/></g></svg><b>Nije hitno</b><span>Dogovorimo termin koji vama odgovara.</span></p><h3 class="dg-pitanje" id="dg-r-prikljucak-n" tabindex="-1">Priključujemo i proveravamo vod.</h3><ol class="dg-saveti"><li>Uz priključak proverimo da li kabl i osigurač odgovaraju uređaju.</li><li>Za klimu obično treba novo kolo sa svojim osiguračem.</li></ol><div class="dg-cene"><p class="dg-cene-n">Okvirne cene</p><ul><li><span>Priključak bojlera ili šporeta</span><b>3.000 din</b></li><li><span>Struja za klimu<small>novo kolo i osigurač</small></span><b>od 8.000 din</b></li></ul></div></section><section data-hitnost="termin" class="dg-ekran dg-ishod" data-ekran="r-tabla" hidden aria-labelledby="dg-r-tabla-n"><p class="dg-hitnost dg-h-termin"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 2.8v4.4M16 2.8v4.4"/></g></svg><b>Nije hitno</b><span>Dogovorimo termin koji vama odgovara.</span></p><h3 class="dg-pitanje" id="dg-r-tabla-n" tabindex="-1">Vreme je za novu tablu.</h3><ol class="dg-saveti"><li>Topljivi osigurači su zastareli i ne štite vas od strujnog udara.</li><li>Nova tabla dobija automatske osigurače i FID sklopku.</li><li>Posao traje oko pola dana. Struja je isključena samo dok radimo.</li></ol><div class="dg-cene"><p class="dg-cene-n">Okvirne cene</p><ul><li><span>Nova razvodna tabla za stan<small>rad</small></span><b>od 10.000 din</b></li><li><span>Ugradnja FID sklopke<small>rad</small></span><b>4.000 din</b></li></ul></div></section><section data-hitnost="termin" class="dg-ekran dg-ishod" data-ekran="r-renoviranje" hidden aria-labelledby="dg-r-renoviranje-n"><p class="dg-hitnost dg-h-termin"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 2.8v4.4M16 2.8v4.4"/></g></svg><b>Nije hitno</b><span>Dogovorimo termin koji vama odgovara.</span></p><h3 class="dg-pitanje" id="dg-r-renoviranje-n" tabindex="-1">Zovite nas pre gipsara i molera.</h3><ol class="dg-saveti"><li>Dođemo, pogledamo i damo pismenu ponudu.</li><li>Žice idu prve, pa tek onda zidovi i boja.</li><li>Na kraju dobijate šemu instalacije, da znate šta je gde.</li></ol><div class="dg-cene"><p class="dg-cene-n">Okvirne cene</p><ul><li><span>Nova instalacija u stanu<small>rad i materijal</small></span><b>2.500–4.500 din/m²</b></li></ul><p class="dg-procena" data-procena-ishod></p></div></section><section data-hitnost="termin" class="dg-ekran dg-ishod" data-ekran="r-punjac" hidden aria-labelledby="dg-r-punjac-n"><p class="dg-hitnost dg-h-termin"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 2.8v4.4M16 2.8v4.4"/></g></svg><b>Nije hitno</b><span>Dogovorimo termin koji vama odgovara.</span></p><h3 class="dg-pitanje" id="dg-r-punjac-n" tabindex="-1">Prvo proverimo da li instalacija može da izdrži.</h3><ol class="dg-saveti"><li>Pogledamo priključak, tablu i mesto za punjač.</li><li>Punjač dobija svoj osigurač i FID zaštitu.</li><li>U zgradi je obično potreban i dogovor sa upravnikom.</li></ol><div class="dg-cene"><p class="dg-cene-n">Okvirne cene</p><ul><li><span>Ugradnja punjača za auto<small>rad, bez punjača</small></span><b>od 12.000 din</b></li></ul></div></section></div>
+  <div class="dg-kraj" data-zavrsetak hidden><div class="pf">
+  <p class="pf-naslov">Pošaljite nam ovo</p>
+  <div class="pf-polja">
+    <label class="pf-polje"><span>Gde ste</span><input type="text" data-pf-naselje list="naselja-lista" autocomplete="off" spellcheck="false" placeholder="naselje, npr. Borča ili Vračar"></label>
+    <fieldset class="pf-kada"><legend>Kada vam odgovara</legend><div><label class="pil"><input type="radio" name="pf-kada" value="Što pre" checked><span>Što pre</span></label><label class="pil"><input type="radio" name="pf-kada" value="Danas"><span>Danas</span></label><label class="pil"><input type="radio" name="pf-kada" value="Sutra"><span>Sutra</span></label><label class="pil"><input type="radio" name="pf-kada" value="Ove nedelje"><span>Ove nedelje</span></label><label class="pil"><input type="radio" name="pf-kada" value="Dogovorićemo se"><span>Dogovorićemo se</span></label></div></fieldset>
+    <label class="pf-polje pf-siroko"><span>Još nešto <i>(nije obavezno)</i></span><textarea data-pf-napomena rows="2" placeholder="sprat, interfon, kada ste kod kuće…"></textarea></label>
+  </div>
+  <p class="pf-pokr" data-pf-pokr aria-live="polite"></p>
+  <div class="pf-pregled"><p class="pf-pregled-n">Poruka koju šaljete</p><pre data-poruka aria-live="polite"></pre></div>
+  <div class="pf-dugmad">
+    <a class="dugme pf-poziv" data-pozovi href="tel:"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 3.5h3.6l1.9 4.8-2.4 1.5a11.5 11.5 0 0 0 5.9 5.9l1.5-2.4 4.8 1.9v3.6a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 3.2 5.7a2 2 0 0 1 2-2.2z"/></g></svg><span>Pozovi</span></a>
+    <a class="dugme pf-viber" data-viber href="viber://forward"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8c5.3 0 8.4 2.6 8.4 7.7s-3.1 7.7-8.4 7.7c-.8 0-1.6-.1-2.4-.2L6 21v-3.9c-1.8-1.3-2.4-3.5-2.4-6.6 0-5.1 3.1-7.7 8.4-7.7z"/><path d="M9.3 7.8c.1 2.9 2.1 5.4 5.2 6l1-1.2-1.6-1.1-.8.6c-1.1-.4-2-1.4-2.4-2.5l.6-.8-1.1-1.6z"/></g></svg><span>Viber</span></a>
+    <a class="dugme pf-wa" data-whatsapp href="https://wa.me/"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 11.8A8.2 8.2 0 0 1 8 19l-4.2 1.1L4.9 16A8.2 8.2 0 1 1 20.2 11.8z"/><path d="M8.9 8.3c0 3.4 2.7 6.4 6.3 6.6l1-1.5-1.8-1.1-1 .8c-1.3-.5-2.3-1.5-2.8-2.8l.8-1-1.1-1.8z"/></g></svg><span>WhatsApp</span></a>
+    <a class="dugme pf-sms" data-sms href="sms:"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h16v11.5H9.5L4 20.5z"/><path d="M8 9h8M8 12.5h5"/></g></svg><span>SMS</span></a>
+    <button type="button" class="dugme tiho pf-kopiraj" data-kopiraj><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8.5" y="8.5" width="12" height="12" rx="2"/><path d="M15.5 8.5V5.5a2 2 0 0 0-2-2h-8a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h3"/></g></svg><span>Kopiraj</span></button>
+  </div>
+  <p class="pf-status" data-status>Sliku kvara ili table dodajte u Viberu ili WhatsAppu, posle teksta.</p>
+</div><button type="button" class="dg-ispocetka" data-ispocetka>Počni ispočetka</button></div>
+  <datalist id="naselja-lista"><option value="Altina"><option value="Autokomanda"><option value="Banjica"><option value="Banovo brdo"><option value="Barajevo"><option value="Batajnica"><option value="Bečmen"><option value="Beli Potok"><option value="Bežanijska kosa"><option value="Blokovi"><option value="Boleč"><option value="Borča"><option value="Braće Jerković"><option value="Busije"><option value="Cerak"><option value="Čubura"><option value="Čukarica"><option value="Cvetkova pijaca"><option value="Dedinje"><option value="Đeram"><option value="Dobanovci"><option value="Dorćol"><option value="Dušanovac"><option value="Fontana"><option value="Galenika"><option value="Gornji grad"><option value="Grocka"><option value="Hadžipopovac"><option value="Jajinci"><option value="Jakovo"><option value="Julino brdo"><option value="Kaluđerica"><option value="Kalvarija"><option value="Kanarevo brdo"><option value="Karaburma"><option value="Konjarnik"><option value="Kosančićev venac"><option value="Košutnjak"><option value="Kotež"><option value="Krnjača"><option value="Krunski venac"><option value="Kumodraž"><option value="Labudovo brdo"><option value="Lazarevac"><option value="Ledine"><option value="Leštane"><option value="Lion"><option value="Mali Mokri Lug"><option value="Medaković"><option value="Miljakovac"><option value="Mirijevo"><option value="Mladenovac"><option value="Neimar"><option value="Novi Beograd"><option value="Obrenovac"><option value="Ostružnica"><option value="Ovča"><option value="Padinska Skela"><option value="Palilula"><option value="Petlovo brdo"><option value="Petrovčić"><option value="Rakovica"><option value="Resnik"><option value="Ripanj"><option value="Ritopek"><option value="Sajam"><option value="Savski venac"><option value="Senjak"><option value="Skadarlija"><option value="Slavija"><option value="Sopot"><option value="Sremčica"><option value="Stari grad"><option value="Studentski grad"><option value="Surčin"><option value="Tašmajdan"><option value="Topčider"><option value="Tošin bunar"><option value="Ugrinovci"><option value="Umka"><option value="Veliki Mokri Lug"><option value="Vidikovac"><option value="Vidikovac (Rakovica)"><option value="Vinča"><option value="Višnjica"><option value="Voždovac"><option value="Vračar"><option value="Žarkovo"><option value="Zeleni venac"><option value="Zemun"><option value="Zemun Polje"><option value="Zvezdara"></datalist>
+</div>
+    </div>
+  </div>
+</section>
+
+<div class="traka-trake" aria-hidden="true"></div>
+
+<section class="band usluge" id="usluge" aria-labelledby="usluge-n">
+  <div class="unutra">
+    <div class="sekcija-vrh"><div><p class="oznaka">Usluge</p><h2 id="usluge-n">Šta radimo</h2></div><p class="opis">Od jedne utičnice do nove instalacije. Kliknite uslugu i vodič vam kaže šta da uradite i koliko košta.</p></div>
+    <div class="usluge-mreza"><a class="usluga" href="#kvar" data-u-vodic="nestalo"><span class="br">01</span><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H13z"/></g></svg><h3>Hitne popravke</h3><p>Nestalo struje, iskače osigurač, varniči utičnica. Dolazimo isti dan.</p><span class="vodic">Šta da radim <svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></span></a><a class="usluga" href="#kvar" data-u-vodic="ugradnja"><span class="br">02</span><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.6 1 2.5h6c0-.9.2-1.7 1-2.5A6 6 0 0 0 12 3z"/><path d="M12 7.5l-1.5 3h3L12 13.5"/></g></svg><h3>Rasveta</h3><p>Lusteri, plafonjere, LED trake, spoljna svetla.</p><span class="vodic">Šta da radim <svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></span></a><a class="usluga" href="#kvar" data-u-vodic="ne-radi"><span class="br">03</span><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="8.6" cy="12" r="1.3"/><circle cx="15.4" cy="12" r="1.3"/><path d="M12 3v2.6M12 18.4V21"/></g></svg><h3>Utičnice i prekidači</h3><p>Zamena starih i nove tamo gde vam trebaju.</p><span class="vodic">Šta da radim <svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></span></a><a class="usluga" href="#kvar" data-u-vodic="ugradnja"><span class="br">04</span><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2.5" width="14" height="19" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 6h.01M11 6h5"/></g></svg><h3>Priključci uređaja</h3><p>Bojler, šporet, klima i TA peć, priključeni kako treba.</p><span class="vodic">Šta da radim <svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></span></a><a class="usluga" href="#kvar" data-u-vodic="tabla"><span class="br">05</span><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3.5" width="18" height="17" rx="2"/><path d="M3 8h18"/><path d="M7 11v4.5M10.3 11v4.5M13.7 11v4.5M17 11v4.5"/></g></svg><h3>Razvodne table</h3><p>Nova tabla sa automatskim osiguračima i FID zaštitom.</p><span class="vodic">Šta da radim <svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></span></a><a class="usluga" href="#kvar" data-u-vodic="renoviranje"><span class="br">06</span><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M12.6 11.5l-2.1 3.2h3l-2.1 3.3"/></g></svg><h3>Nova instalacija</h3><p>Za renoviranje stana ili kuće, od šeme do poslednje utičnice.</p><span class="vodic">Šta da radim <svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></span></a><a class="usluga" href="#kvar" data-u-vodic="punjac"><span class="br">07</span><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 16.5v-3l1.6-4.4A2 2 0 0 1 7 7.8h7.6a2 2 0 0 1 1.9 1.3l1.6 4.4v3z"/><path d="M6 19.5v-3M15.6 19.5v-3"/><circle cx="7.4" cy="13.4" r=".9"/><circle cx="14.2" cy="13.4" r=".9"/><path d="M18.1 11.5h1.4a1.5 1.5 0 0 1 1.5 1.5v3"/><path d="M20 4v3M22 4v3M19.5 7h3v1.5a1.5 1.5 0 0 1-3 0z"/></g></svg><h3>Punjač za auto</h3><p>Kućni punjač, uz proveru da li instalacija može da ga izdrži.</p><span class="vodic">Šta da radim <svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></g></svg></span></a><div class="usluga"><span class="br">08</span><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8 20 6v6c0 4.6-3.4 8.1-8 9.2C7.4 20.1 4 16.6 4 12V6z"/><path d="M8.5 12l2.5 2.5 4.6-5"/></g></svg><h3>Pregled instalacije</h3><p>Pre kupovine ili useljenja: šta je staro, šta je opasno, šta može da sačeka.</p></div></div>
+  </div>
+</section>
+
+<section class="band cene" id="cene" aria-labelledby="cene-n">
+  <div class="unutra">
+    <div class="sekcija-vrh"><div><p class="oznaka">Cenovnik · primer</p><h2 id="cene-n">Cene na tabli</h2></div><p class="opis">Pre posla znate koliko košta. Za manje poslove cena je ovde. Za veće dajemo pisanu ponudu posle pregleda.</p></div>
+    <div class="cen" data-cenovnik>
+  <label class="cen-trazi"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></g></svg><span class="vh">Pretraži cenovnik</span><input type="search" data-cene-pretraga placeholder="Pretraži: utičnica, luster, tabla…" autocomplete="off"></label>
+  <div class="cen-grupe"><section class="cen-grupa" data-cen-grupa><h3>Dolazak</h3><ul><li class="cen-red" data-cena-red><span class="cen-naziv">Izlazak i pregled<small>ne plaća se posebno ako odmah radimo</small></span><b class="cen-iznos">2.000 din</b></li><li class="cen-red" data-cena-red><span class="cen-naziv">Hitan izlazak, isti dan<small>izlazak i pregled</small></span><b class="cen-iznos">4.000 din</b></li><li class="cen-red" data-cena-red><span class="cen-naziv">Noću, nedeljom i praznikom<small>izlazak i pregled, 21–7 h</small></span><b class="cen-iznos">6.000 din</b></li><li class="cen-red" data-cena-red><span class="cen-naziv">Prigradske opštine<small>za put</small></span><b class="cen-iznos">+1.000 din</b></li></ul></section><section class="cen-grupa" data-cen-grupa><h3>Popravke</h3><ul><li class="cen-red" data-cena-red><span class="cen-naziv">Traženje kvara u zidu<small>bez nepotrebnog rušenja</small></span><b class="cen-iznos">od 3.000 din</b></li><li class="cen-red" data-cena-red><span class="cen-naziv">Zamena utičnice<small>po komadu, svaka sledeća 1.000</small></span><b class="cen-iznos">2.000 din</b></li><li class="cen-red" data-cena-red><span class="cen-naziv">Zamena prekidača<small>po komadu, svaki sledeći 1.000</small></span><b class="cen-iznos">2.000 din</b></li><li class="cen-red" data-cena-red><span class="cen-naziv">Zamena osigurača automatskim<small>po komadu</small></span><b class="cen-iznos">2.500 din</b></li></ul></section><section class="cen-grupa" data-cen-grupa><h3>Ugradnja</h3><ul><li class="cen-red" data-cena-red><span class="cen-naziv">Luster ili plafonjera<small>po komadu</small></span><b class="cen-iznos">2.500 din</b></li><li class="cen-red" data-cena-red><span class="cen-naziv">LED rasveta<small>zavisi od dužine</small></span><b class="cen-iznos">od 3.000 din</b></li><li class="cen-red" data-cena-red><span class="cen-naziv">Nova utičnica sa kablom<small>štemovanje, kabl, kutija</small></span><b class="cen-iznos">od 3.500 din</b></li><li class="cen-red" data-cena-red><span class="cen-naziv">Priključak bojlera ili šporeta</span><b class="cen-iznos">3.000 din</b></li><li class="cen-red" data-cena-red><span class="cen-naziv">Struja za klimu<small>novo kolo i osigurač</small></span><b class="cen-iznos">od 8.000 din</b></li></ul></section><section class="cen-grupa" data-cen-grupa><h3>Veći poslovi</h3><ul><li class="cen-red" data-cena-red><span class="cen-naziv">Ugradnja FID sklopke<small>rad</small></span><b class="cen-iznos">4.000 din</b></li><li class="cen-red" data-cena-red><span class="cen-naziv">Nova razvodna tabla za stan<small>rad</small></span><b class="cen-iznos">od 10.000 din</b></li><li class="cen-red" data-cena-red><span class="cen-naziv">Novo strujno kolo<small>rad</small></span><b class="cen-iznos">od 8.000 din</b></li><li class="cen-red" data-cena-red><span class="cen-naziv">Nova instalacija u stanu<small>rad i materijal</small></span><b class="cen-iznos">2.500–4.500 din/m²</b></li><li class="cen-red" data-cena-red><span class="cen-naziv">Ugradnja punjača za auto<small>rad, bez punjača</small></span><b class="cen-iznos">od 12.000 din</b></li></ul></section></div>
+  <p class="cen-prazno" data-cene-prazno hidden>Toga nema u cenovniku. Pitajte nas, reći ćemo cenu unapred.</p>
+  <p class="cen-nap">Cene su za rad, bez materijala, osim gde piše drugačije. Materijal plaćate po računu iz prodavnice.</p>
+</div>
+  </div>
+</section>
+
+<section class="band pravila" aria-labelledby="pravila-n">
+  <div class="unutra">
+    <div class="gore"><h2 id="pravila-n">Četiri pravila</h2><p>Važe za svaki posao, mali i veliki</p></div>
+    <div class="pravila-mreza"><div><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12.5V4h8.5L21 13.5 13.5 21z"/><circle cx="7.6" cy="8.1" r="1.6"/></g></svg><h3>Cena pre posla</h3><p>Kažemo koliko košta pre nego što počnemo. Na kraju nema iznenađenja.</p></div><div><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.2l3.2 2"/></g></svg><h3>Dolazimo kad kažemo</h3><p>Ako kasnimo, javimo se. Hitne kvarove gledamo isti dan.</p></div><div><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 2.5l-3.8 8.8"/><path d="M6.5 12.5h10.5l1.5 9H5z"/><path d="M9.5 16v5.5M13 16v5.5"/></g></svg><h3>Čisto za sobom</h3><p>Kad štemujemo, posle i počistimo. Prašina ne ostaje vama.</p></div><div><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8 20 6v6c0 4.6-3.4 8.1-8 9.2C7.4 20.1 4 16.6 4 12V6z"/><path d="M8.5 12l2.5 2.5 4.6-5"/></g></svg><h3>Garancija na rad</h3><p>12 meseci na sve što uradimo. Ako nešto ne valja, dolazimo besplatno.</p></div></div>
+  </div>
+</section>
+
+<section class="band kako" id="kako" aria-labelledby="kako-n">
+  <div class="unutra">
+    <div class="sekcija-vrh"><div><p class="oznaka">Kako radimo</p><h2 id="kako-n">Od poziva do računa</h2></div><p class="opis">Četiri koraka, uvek istim redom. Bez iznenađenja na kraju.</p></div>
+    <ol class="kako-lista"><li><h3>Javite se</h3><p>Pozovite, pišite na Viber ili ovde kliknite šta se desilo. Sajt složi poruku umesto vas.</p></li><li><h3>Kažemo cenu</h3><p>Za manje poslove odmah, za veće posle pregleda. Uvek pre početka rada.</p></li><li><h3>Uradimo i počistimo</h3><p>Radimo sa ispravnim materijalom i ostavljamo prostor kakav smo zatekli.</p></li><li><h3>Račun i garancija</h3><p>Dobijate račun za rad i 12 meseci garancije. Za veće poslove i šemu instalacije.</p></li></ol>
+  </div>
+</section>
+
+<section class="band gde" id="gde" aria-labelledby="gde-n">
+  <div class="unutra gde-mreza">
+    <div><p class="oznaka">Gde dolazimo</p><h2 id="gde-n">Ceo Beograd</h2><p class="opis" style="color:var(--meko);font-size:18px;max-width:34ch;margin:18px 0 0">Upišite naselje i odmah vidite da li dolazimo i koliko košta izlazak.</p><svg class="radar" viewBox="0 0 240 240" aria-hidden="true">
+  <defs><linearGradient id="r-snop" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffd400" stop-opacity="0"/><stop offset="1" stop-color="#ffd400" stop-opacity=".45"/></linearGradient></defs>
+  <circle cx="120" cy="120" r="112" class="r-prsten r-spolja"/><circle cx="120" cy="120" r="78" class="r-prsten"/><circle cx="120" cy="120" r="40" class="r-prsten"/>
+  <path d="M120 8v224M8 120h224" class="r-osa"/>
+  <g class="r-snop"><path d="M120 120 L120 8 A112 112 0 0 1 199.2 40.8 Z" fill="url(#r-snop)"/></g>
+  <circle cx="120" cy="120" r="6" class="r-centar"/>
+  <circle cx="150" cy="86" r="3.2" class="r-tacka" style="animation-delay:0s"/><circle cx="92" cy="70" r="3.2" class="r-tacka" style="animation-delay:0.35s"/><circle cx="170" cy="140" r="3.2" class="r-tacka" style="animation-delay:0.7s"/><circle cx="78" cy="150" r="3.2" class="r-tacka" style="animation-delay:1.0499999999999998s"/><circle cx="128" cy="176" r="3.2" class="r-tacka" style="animation-delay:1.4s"/><circle cx="60" cy="104" r="3.2" class="r-tacka" style="animation-delay:1.75s"/><circle cx="184" cy="96" r="3.2" class="r-tacka" style="animation-delay:2.0999999999999996s"/><circle cx="104" cy="132" r="3.2" class="r-tacka" style="animation-delay:2.4499999999999997s"/>
+  <circle cx="200" cy="196" r="3" class="r-tacka r-prig"/><circle cx="34" cy="46" r="3" class="r-tacka r-prig"/><circle cx="212" cy="58" r="3" class="r-tacka r-prig"/><circle cx="30" cy="190" r="3" class="r-tacka r-prig"/>
+  <text x="120" y="102" class="r-tekst">BEOGRAD</text>
+</svg></div>
+    <div class="pokr" data-pokrivenost>
+  <label class="pokr-polje"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.5s-7-6.3-7-11.8a7 7 0 0 1 14 0c0 5.5-7 11.8-7 11.8z"/><circle cx="12" cy="9.7" r="2.6"/></g></svg><span class="vh">Vaše naselje</span><input type="text" data-pokr-unos list="naselja-lista" autocomplete="off" spellcheck="false" placeholder="Upišite naselje: Borča, Cerak, Zemun…"></label>
+  <p class="pokr-rez" data-pokr-rezultat aria-live="polite">Dolazimo u svih 10 gradskih opština. U prigradske uz doplatu za put.</p>
+  <div class="pokr-liste"><div><p class="pokr-n">Gradske opštine</p><ul class="pokr-opstine"><li data-opstina="Čukarica">Čukarica</li><li data-opstina="Novi Beograd">Novi Beograd</li><li data-opstina="Palilula">Palilula</li><li data-opstina="Rakovica">Rakovica</li><li data-opstina="Savski venac">Savski venac</li><li data-opstina="Stari grad">Stari grad</li><li data-opstina="Voždovac">Voždovac</li><li data-opstina="Vračar">Vračar</li><li data-opstina="Zemun">Zemun</li><li data-opstina="Zvezdara">Zvezdara</li></ul></div>
+  <div><p class="pokr-n">Prigradske, uz doplatu</p><ul class="pokr-opstine pokr-prig"><li data-opstina="Barajevo">Barajevo</li><li data-opstina="Grocka">Grocka</li><li data-opstina="Lazarevac">Lazarevac</li><li data-opstina="Mladenovac">Mladenovac</li><li data-opstina="Obrenovac">Obrenovac</li><li data-opstina="Sopot">Sopot</li><li data-opstina="Surčin">Surčin</li></ul></div></div>
+</div>
+  </div>
+</section>
+
+<section class="band mi" id="mi" aria-labelledby="mi-n">
+  <div class="unutra mi-mreza">
+    <div class="mi-tekst">
+      <p class="oznaka">Ko dolazi</p>
+      <h2 id="mi-n">Nas dvojica. Nema call centra.</h2>
+      <p>Osigurač su Bogdan i Ime drugara. Kad pozovete, javlja se jedan od nas. I jedan od nas dolazi.</p>
+      <p class="novi"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H13z"/></g></svg><span>Tek otvaramo servis. Zato nam je svaka preporuka važna.</span></p>
+    </div>
+    <div class="ljudi"><div class="covek"><div class="slika-mesto"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5.5a4 4 0 0 0 4.9 5L21 12l-9 9-3-3 9-9-1.4-1.6a4 4 0 0 0-5 4.9"/><path d="M3 21l6-6"/></g></svg><span>ovde ide<br>vaša slika</span></div><h3>Bogdan</h3><p>električar</p></div><div class="covek"><div class="slika-mesto"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5.5a4 4 0 0 0 4.9 5L21 12l-9 9-3-3 9-9-1.4-1.6a4 4 0 0 0-5 4.9"/><path d="M3 21l6-6"/></g></svg><span>ovde ide<br>vaša slika</span></div><h3>Ime drugara</h3><p>električar</p></div></div>
+  </div>
+</section>
+
+<section class="band pitanja" id="pitanja" aria-labelledby="pitanja-n">
+  <div class="unutra pitanja-mreza">
+    <div><p class="oznaka">Pitanja</p><h2 id="pitanja-n">Pre nego što pozovete</h2><p class="opis">Ako ovde nema odgovora, pitajte nas. Odgovaramo i na Viberu.</p></div>
+    <div class="pit"><details><summary>Koliko košta izlazak na teren?</summary><p>2.000 dinara u gradskim opštinama. Ako odmah uradimo popravku, izlazak ne plaćate posebno.</p></details><details><summary>Da li radite noću i vikendom?</summary><p>Hitne kvarove da, svaki dan, uz doplatu. Sve što nije hitno zakazujemo radnim danima i subotom.</p></details><details><summary>Ko kupuje materijal?</summary><p>Kako vam odgovara. Možemo mi, po ceni iz prodavnice i uz račun, ili vi, po spisku koji vam pošaljemo.</p></details><details><summary>Nema struje u celoj ulici. Da li da zovem vas?</summary><p>Ne. Kvar na mreži rešava Elektrodistribucija, i to besplatno. Nas zovite ako komšije imaju struju, a vi ne.</p></details><details><summary>Da li dolazite van Beograda?</summary><p>U prigradske opštine da, uz doplatu za put. Za druga mesta pitajte, dogovorićemo se.</p></details><details><summary>Da li dobijam račun i garanciju?</summary><p>Da, za svaki posao. Na rad dajemo 12 meseci garancije.</p></details></div>
+  </div>
+</section>
+</main>
+
+<footer class="podnozje">
+  <div class="pod-unutra">
+    <span class="pod-rec" aria-hidden="true">Osigurač</span>
+    <div class="pod-kolone">
+      <div><p class="n">Telefon i Viber</p><p><a data-pozovi href="tel:">06x xxx xx xx</a></p></div>
+      <div><p class="n">Radno vreme</p><p>Pon–sub 7–21 h<br>Hitno: svaki dan, 0–24, uz doplatu</p></div>
+      <div><p class="n">Gde dolazimo</p><p>Beograd, sve gradske opštine. Prigradske uz doplatu.</p></div>
+      <div><p class="n">Dim ili plamen</p><p><b class="vat">193</b><br>Prvo zovite vatrogasce.</p></div>
+    </div>
+    <p class="napomena">Prototip. Ime servisa je radno. Broj telefona, cene, radno vreme, garancija i oblast rada su primer dok ih Bogdan i drugar ne potvrde.</p>
+  </div>
+</footer>
+<nav class="traka-tel" aria-label="Brzi kontakt">
+  <a href="tel:" data-pozovi><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.2 3.5h3.6l1.9 4.8-2.4 1.5a11.5 11.5 0 0 0 5.9 5.9l1.5-2.4 4.8 1.9v3.6a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 3.2 5.7a2 2 0 0 1 2-2.2z"/></g></svg><span>Pozovi</span></a>
+  <a href="viber://forward" data-viber-direkt><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8c5.3 0 8.4 2.6 8.4 7.7s-3.1 7.7-8.4 7.7c-.8 0-1.6-.1-2.4-.2L6 21v-3.9c-1.8-1.3-2.4-3.5-2.4-6.6 0-5.1 3.1-7.7 8.4-7.7z"/><path d="M9.3 7.8c.1 2.9 2.1 5.4 5.2 6l1-1.2-1.6-1.1-.8.6c-1.1-.4-2-1.4-2.4-2.5l.6-.8-1.1-1.6z"/></g></svg><span>Viber</span></a>
+  <a href="#kvar" class="glavni" data-na-dijagnozu><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H13z"/></g></svg><span>Šta se desilo?</span></a>
+</nav>
+<script type="application/json" id="elektro-podaci">{"ime":"Osigurač","BROJ":null,"M2":[2500,4500],"radnoVreme":{"od":7,"do":21,"dani":"ponedeljak–subota","tekst":"Pon–sub 7–21 h","hitno":"Hitno: svaki dan, 0–24, uz doplatu"},"naselja":{"Borča":"Palilula","Krnjača":"Palilula","Ovča":"Palilula","Kotež":"Palilula","Karaburma":"Palilula","Višnjica":"Palilula","Padinska Skela":"Palilula","Tašmajdan":"Palilula","Hadžipopovac":"Palilula","Banjica":"Voždovac","Kumodraž":"Voždovac","Braće Jerković":"Voždovac","Medaković":"Voždovac","Dušanovac":"Voždovac","Autokomanda":"Voždovac","Ripanj":"Voždovac","Beli Potok":"Voždovac","Jajinci":"Voždovac","Konjarnik":"Zvezdara","Mirijevo":"Zvezdara","Mali Mokri Lug":"Zvezdara","Veliki Mokri Lug":"Zvezdara","Đeram":"Zvezdara","Lion":"Zvezdara","Cvetkova pijaca":"Zvezdara","Batajnica":"Zemun","Altina":"Zemun","Galenika":"Zemun","Zemun Polje":"Zemun","Gornji grad":"Zemun","Ugrinovci":"Zemun","Kalvarija":"Zemun","Busije":"Zemun","Bežanijska kosa":"Novi Beograd","Ledine":"Novi Beograd","Fontana":"Novi Beograd","Blokovi":"Novi Beograd","Tošin bunar":"Novi Beograd","Studentski grad":"Novi Beograd","Banovo brdo":"Čukarica","Žarkovo":"Čukarica","Cerak":"Čukarica","Vidikovac":"Čukarica","Julino brdo":"Čukarica","Umka":"Čukarica","Sremčica":"Čukarica","Ostružnica":"Čukarica","Košutnjak":"Čukarica","Resnik":"Rakovica","Kanarevo brdo":"Rakovica","Miljakovac":"Rakovica","Vidikovac (Rakovica)":"Rakovica","Labudovo brdo":"Rakovica","Petlovo brdo":"Rakovica","Dedinje":"Savski venac","Senjak":"Savski venac","Topčider":"Savski venac","Sajam":"Savski venac","Dorćol":"Stari grad","Kosančićev venac":"Stari grad","Skadarlija":"Stari grad","Zeleni venac":"Stari grad","Neimar":"Vračar","Krunski venac":"Vračar","Čubura":"Vračar","Slavija":"Vračar","Kaluđerica":"Grocka","Vinča":"Grocka","Leštane":"Grocka","Boleč":"Grocka","Ritopek":"Grocka","Jakovo":"Surčin","Dobanovci":"Surčin","Bečmen":"Surčin","Petrovčić":"Surčin","Mladenovac":"Mladenovac","Lazarevac":"Lazarevac","Obrenovac":"Obrenovac","Barajevo":"Barajevo","Sopot":"Sopot"},"opstine":{"gradske":["Čukarica","Novi Beograd","Palilula","Rakovica","Savski venac","Stari grad","Voždovac","Vračar","Zemun","Zvezdara"],"prigradske":["Barajevo","Grocka","Lazarevac","Mladenovac","Obrenovac","Sopot","Surčin"]},"hitnost":{"odmah":"Što pre","danas":"Danas","termin":"Ove nedelje","mreza":"Dogovorićemo se"}}</script><script src="zajednicko/elektro.js" defer></script>
+<script type="module" src="zajednicko/prijava.js" data-prijava="elektro-servis" data-projekat="Električari, predlog 1" data-boja="#ffd400"></script>
+</body>
+</html>
